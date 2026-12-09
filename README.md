@@ -13,13 +13,13 @@
 > [!NOTE]
 > **`SYSTEM // OPERATOR_PROFILE`**
 >
-> 常驻泰拉大陆与塔卫二的二游玩家，同时也是 **Steam 单机**爱好者；闲暇时会顺手写点同人站点、工具和游戏引擎。
+> 常驻泰拉大陆与塔卫二的二游玩家，同时也是 **Steam 单机**爱好者；闲暇时会顺手写点同人站点和工具。
 
 ```yaml
 # ▸ TERMINAL_CONFIG // PLAYING_NOW
-GACHA_GAMES : [ "明日方舟", "明日方舟：终末地", "其他二游" ]
+GACHA_GAMES : [ "粥", "终", "米" ]
 STEAM_LIB   : [ "硬核动作 / 类魂", "独立精品", "单机剧情" ]
-PLAY_STYLE  : "机制拆解 · 代理指挥偶发漏怪 · Steam 喜加一"
+PLAY_STYLE  : "集 · 卫 · Steam 喜加一"
 ```
 
 ### `01 // ACTIVE_PROJECTS` <sub>近期折腾</sub>
