@@ -1,37 +1,49 @@
 <div align="center">
 
-### `PRTS // RHODES ISLAND TERMINAL`
-# 💠 `horizonzzzz`
+<sub>`PRTS // RHODES ISLAND · ENDFIELD TERMINAL // ACCESS_LEVEL: DR`</sub>
 
-<kbd>ACCESS: GRANTED</kbd> <kbd>STATUS: 正在自律</kbd> <kbd>SANITY: 0 / 135</kbd>
+# ◢ `horizonzzzz` ◣
+
+<kbd>◈ STATUS: ONLINE</kbd> <kbd>⚡ SANITY: 0 / 135</kbd> <kbd>🎮 GAMER & DEV</kbd>
 
 </div>
 
 ---
 
-```text
-> BOOTING PRTS... WELCOME BACK, DOCTOR [horizonzzzz].
-──────────────────────────────────────────────────────
-  常驻战区 : 泰拉大陆 · 动作受苦 · 独立精品
-  作战风格 : 机制研究型 / 高难常客 / 代理指挥偶发失误
-  理智余量 : ██░░░░░░░░  15% (建议立即碎石)
+> [!NOTE]
+> **`SYSTEM // OPERATOR_PROFILE`**
+>
+> 常驻泰拉大陆与塔卫二的二游玩家，同时也是 **Steam 单机**爱好者；闲暇时会顺手写点同人站点、工具和游戏引擎。
+
+```yaml
+# ▸ TERMINAL_CONFIG // PLAYING_NOW
+GACHA_GAMES : [ "明日方舟", "明日方舟：终末地", "其他二游" ]
+STEAM_LIB   : [ "硬核动作 / 类魂", "独立精品", "单机剧情" ]
+PLAY_STYLE  : "机制拆解 · 代理指挥偶发漏怪 · Steam 喜加一"
 ```
 
-### 📡 档案摘要
+### `01 // ACTIVE_PROJECTS` <sub>近期折腾</sub>
 
-| 模块 | 评级 | 备注 |
-| :--- | :---: | :--- |
-| **🎮 游戏作战** | `EX` | 明日方舟 & 各类硬核动作/策略游戏玩家，偏爱机制拆解与通关正反馈 |
-| **📐 逻辑演算** | `A+` | 偶尔围观形式化数学、AI 模型生态与有趣的开源项目 |
-| **🔧 工程考据** | `A` | 实用主义硬件参数党，顺便收集好看的二次元人设图 |
+| 编号 | 项目代号 | 标签 | 档案说明 |
+| :--- | :--- | :---: | :--- |
+| `PRJ-01` | **`arkarchive`** | <kbd>Arknights</kbd> | 明日方舟主题归档 / 资料类项目 |
+| `PRJ-02` | **`prts-optometry`** | <kbd>TypeScript</kbd> | 明日方舟同人主题网站 |
+| `PRJ-03` | **`iwanna-gm8-web-engine`** | <kbd>Rust</kbd> <kbd>Wasm</kbd> | GM8 游戏 WebAssembly 网页运行引擎 `WIP` |
 
 ---
 
-<details>
-<summary><code>[ PRTS 提示：检测到一条加密日志 ]</code></summary>
-
-> **系统警告**：博士，基建该换班了，另外刚才那把代理指挥又漏怪了。
+> [!WARNING]
+> **`PRTS_ALERT // NOTIFICATION`**
 >
-> `// END OF TRANSMISSION.`
+> 博士，基建该换班了；另外终末地的产线拉完了吗，Steam 库里吃灰的单机清完了吗？
+
+<details>
+<summary><code>▸ [ CLICK TO DECRYPT // 终端附加日志 ]</code></summary>
+
+```ini
+[LOG_END]
+msg = "欢迎路过此终端，祝十连双黄、单机不卡关。"
+status = STANDBY
+```
 
 </details>
